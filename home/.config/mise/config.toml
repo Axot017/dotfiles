@@ -6,6 +6,6 @@
 "pi" = "1.6.1"
 "rtk" = "1.1.0"
 "ripgrep" = "16.0.0"
-"tree-sitter" = "0.27.2"
+"tree-sitter" = "0.27.3"
 
 "go:github.com/joshmedeski/sesh/v2" = "v2.34.0"
